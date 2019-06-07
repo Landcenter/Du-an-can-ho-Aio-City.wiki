@@ -16,14 +16,19 @@ Mặc dù muốn quá trình cổ phần hóa diễn ra theo kế hoạch, tuy n
 Vui an cư đầu tư cùng Mr. Triều 09166949 là dịch vụ tư vấn chính thức của landcenter.vn dành cho bất động sản như mua bán, cho thuê, ký gửi các loại căn hộ, nhà phố, đất nền…với hơn 3 năm kinh nghiệm trong nghề. Ở mỗi dự án khác nhau, tôi sẽ có những góc nhìn khác nhau để giúp khách hàng có thêm nhiều thông tin để dễ dàng hơn trong việc lựa chọn dự án. Có thể là mua ở đâu sống tốt, dự án nào chủ đầu tư uy tín, giải pháp tài chính nào phù hợp. Quý khách có thể chia sẻ với Vui an cư đầu tư cùng Mr. Triều 09166949 để đem lại cho quý khách những giải pháp phù hợp nhất có thể.                
 
 Founder Landcenter.vn - Đoàn Vương Triều
+
 Email: doanvuongtrieu@gmail.com
+
 Phone Number: +84909166949
 
 Source:
 
 [Căn hộ Aio City on Getpoket](https://getpocket.com/@landcenter/share/4253526)
+
 [Căn hộ Aio City on Plurk](https://www.plurk.com/p/ncpix5)
+
 [Căn hộ Aio City on Twitter](https://twitter.com/Landcenter2/status/1136553365008048128)
+
 [Căn hộ Aio City on Trello](https://trello.com/c/kmryBFVR/1-c%C4%83n-h%E1%BB%99-aio-city-t%E1%BA%A1i-b%C3%ACnh-t%C3%A2n-c%C3%B3-th%E1%BB%83-%C4%91%C3%A1p-%E1%BB%A9ng-%C4%91%C6%B0%E1%BB%A3c-t%E1%BA%A5t-c%E1%BA%A3-nh%E1%BB%AFng-y%C3%AAu-c%E1%BA%A7u-c%C6%A1-b%E1%BA%A3n-c%E1%BB%A7a-m%E1%BB%99t-gia-%C4%91%C3%ACnh-v%C3%A0-n%C3%B3-s%E1%BA%BD-tr%E1%BB%9F-th%C3%A0nh-m%E1%BB%99t-d%E1%BB%B1-%C3%A1n-%C4%91%E1%BA%A7u-t)
 
 
